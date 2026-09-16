@@ -1,5 +1,4 @@
-# Uncertainty-Aware Reconstruction of Wall-Bounded Turbulence from 
-# Imperfect PIV-like Measurements via Deep Quantile Regression
+# Uncertainty-Aware Reconstruction of Wall-Bounded Turbulence from Imperfect PIV-like Measurements via Deep Quantile Regression
 
 This repository contains the implementation associated with our work on
 uncertainty-aware reconstruction of three-dimensional turbulent velocity
