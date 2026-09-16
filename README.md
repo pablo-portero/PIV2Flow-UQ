@@ -65,6 +65,31 @@ The adversarial objective is applied only to the median prediction to promote
 realistic small-scale turbulent structures while preserving the interpretation
 of the outer quantiles.
 
+## Deep Quantile Regression
+
+Uncertainty is represented directly through conditional quantiles rather than
+through a prescribed parametric distribution.
+
+RestorationMAE predicts
+
+$$
+\mathcal{A}_1 = \{0.1,\,0.5,\,0.9\},
+$$
+
+which provide a compact description of the restored-plane uncertainty.
+
+The Slice-Conditional U-Net predicts
+
+$$
+\mathcal{A}_2 =
+\{0.05,\,0.10,\,0.20,\,0.40,\,0.50,\,0.60,\,0.80,\,0.90,\,0.95\}.
+$$
+
+The median provides the central reconstruction, while the remaining quantiles
+describe the associated predictive uncertainty. 
+No Gaussian or other parametric distribution is imposed on the reconstruction
+error.
+
 
 ## Training
 
