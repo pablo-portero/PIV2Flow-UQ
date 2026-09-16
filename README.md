@@ -139,7 +139,7 @@ component, the model predicts nine conditional quantiles
 
 $$
 \mathcal{A}_2 =
-\{ 0.05,\;0.10,\;0.20,\;0.40,\;0.50,\;0.60,\;0.80,\;0.90,\;0.95 \}.
+\left{ 0.05,\;0.10,\;0.20,\;0.40,\;0.50,\;0.60,\;0.80,\;0.90,\;0.95 \right}.
 $$
 
 <p align="justify">
