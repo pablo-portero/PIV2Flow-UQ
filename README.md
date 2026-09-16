@@ -32,8 +32,49 @@ degraded PIV-like observation.
 
 RestorationMAE predicts the conditional quantiles
 
-\[ q_{0.1}, \qquad q_{0.5}, \qquad q_{0.9}, \]
+\[ 
+q_{0.1}, \qquad q_{0.5}, \qquad q_{0.9}, 
+\]
 
 providing both a central reconstruction and a local estimate of restoration
 uncertainty.
 
+
+
+## Stage II — Slice-Conditional U-Net
+
+The restored 2D plane and its uncertainty are used to reconstruct the
+surrounding three-dimensional velocity field.
+
+<p align="center">
+  <img src="figures/Slice-Conditional_UNet.png" width="900">
+</p>
+
+The target spanwise position is encoded and injected into the U-Net through
+Feature-wise Linear Modulation (FiLM), allowing a single generator to predict
+all spanwise slices.
+
+
+### PatchGAN discriminator
+
+<p align="center">
+  <img src="figures/PatchDiscriminator.png" width="650">
+</p>
+
+The adversarial objective is applied only to the median prediction to promote
+realistic small-scale turbulent structures while preserving the interpretation
+of the outer quantiles.
+
+
+## Training
+
+<p align="center">
+  <img src="figures/training_loop.png" width="900">
+</p>
+
+Both stages are optimized within the same training loop using disjoint
+parameter sets.
+
+The RestorationMAE quantiles are detached before being passed to the
+Slice-Conditional U-Net, preventing gradients from the volumetric stage from
+updating the restoration network.
