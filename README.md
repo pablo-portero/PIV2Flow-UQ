@@ -30,13 +30,7 @@ degraded PIV-like observation.
   <img src="figures/RestorationMAE.png" width="900">
 </p>
 
-RestorationMAE predicts the conditional quantiles
-
-$$
-q_{0.1}, \qquad q_{0.5}, \qquad q_{0.9}, 
-$$
-
-providing both a central reconstruction and a local estimate of restoration
+RestorationMAE predicts the conditional quantiles providing both a central reconstruction and a local estimate of restoration
 uncertainty.
 
 
