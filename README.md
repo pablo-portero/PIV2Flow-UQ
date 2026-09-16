@@ -69,7 +69,7 @@ of the outer quantiles.
 ## Training
 
 <p align="center">
-  <img src="figures/training_loop.png" width="900">
+  <img src="figures/Training_loop.png" width="900">
 </p>
 
 Both stages are optimized within the same training loop using disjoint
