@@ -136,10 +136,12 @@ features.
 The output is again probabilistic rather than deterministic. For each velocity
 component, the model predicts nine conditional quantiles 
 </p>  
+
 $$
 \mathcal{A}_2 =
-\{0.05,\;0.10,\;0.20,\;0.40,\;0.50,\;0.60,\;0.80,\;0.90,\;0.95\}.
+{0.05,\;0.10,\;0.20,\;0.40,\;0.50,\;0.60,\;0.80,\;0.90,\;0.95}.
 $$
+
 <p align="justify">
 The median is used as the central reconstructed slice, while the remaining
 quantiles define the predictive uncertainty across the reconstructed volume.
