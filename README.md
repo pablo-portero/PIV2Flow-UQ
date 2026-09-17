@@ -225,7 +225,7 @@ propagated into the final 3D prediction.
 ### Repository structure
 <p align="justify">
 The main scripts required to reproduce the reconstruction framework are located in the `scripts/` directory:
-<\p>
+</p>
 
 ```text
 PIV2Flow-UQ/
@@ -238,24 +238,24 @@ PIV2Flow-UQ/
 ```
 <p align="justify">
 `Pre_Processing_Tool.py` generates the degraded PIV-like observations from the original three-dimensional flow fields, while `RestorationMAE_SliceUNet2D_UQ.py` contains the two-stage restoration and volumetric reconstruction framework.
-<\p>
+</p>
 
 ### Installation
 
 <p align="justify">
 The code was developed and tested with Python 3.10.
-<\p>
+</p>
   
 <p align="justify">
 Create a Python 3.10 virtual environment:
-<\p>
+</p>
   
 ```bash
 python3.10 -m venv .venv
 ```
 <p align="justify">
 Activate the environment:
-<\p>
+</p>
 
 ```bash
 source .venv/bin/activate
@@ -263,7 +263,7 @@ source .venv/bin/activate
 
 <p align="justify">
 Install the required dependencies:
-<\p>
+</p>
   
 ```bash
 pip install -e .
@@ -271,20 +271,20 @@ pip install -e .
 
 <p align="justify">
 All Python dependencies required by the reconstruction framework are specified in `pyproject.toml`.
-<\p>
+</p>
 
 ## Data
 
 <p align="justify">
 Part of the dataset associated with this work is available through Figshare:
-<\p>
+</p>
   
 [https://doi.org/10.25452/figshare.plus.30636068](https://doi.org/10.25452/figshare.plus.30636068)
 
 <p align="justify">
 The original three-dimensional flow fields can be processed using the preprocessing pipeline provided in this repository to generate the PIV-like observations used as input to the reconstruction framework.
 If additional data are required, or if further information about the data structure is needed, please contact me.
-<\p>
+</p>
   
 ## Usage
 
@@ -292,42 +292,44 @@ If additional data are required, or if further information about the data struct
 
 <p align="justify">
 PIV-like measurements can be generated from the original three-dimensional flow fields using:
-<\p>
+</p>
 
 ```bash
 python scripts/Pre_Processing_Tool.py
 ```
 <p align="justify">
 The preprocessing pipeline progressively degrades the original velocity fields through the measurement operators described above, producing the imperfect two-dimensional observations used as input to Stage I.
-<\p>
+</p>
 
 ### Train the reconstruction framework
 
 <p align="justify">
 The complete two-stage reconstruction framework can be trained using:
-<\p>
+</p>
   
 ```bash
 python scripts/RestorationMAE_SliceUNet2D_UQ.py
 ```
 <p align="justify">
 The script trains:
-<\p>
+</p>
 
+<p align="justify">
 1. the `RestorationMAE` model for uncertainty-aware restoration of the degraded two-dimensional observation;
 2. the `Slice-Conditional U-Net` for uncertainty-aware reconstruction of the three-dimensional velocity field;
 3. the `PatchGAN` discriminator used during training of the volumetric reconstruction stage.
+</p>
 
 <p align="justify">
 Model checkpoints are saved during training and can subsequently be used for reconstruction and inference.
-<\p>
+</p>
 
 ### Inference
 
 <p align="justify">
 Inference is performed using the trained model weights to reconstruct the three-dimensional velocity field from a PIV-like observation.
 The corresponding inference utilities and pretrained model weights will be added to the repository.
-<\p>
+</p>
 
 
 
