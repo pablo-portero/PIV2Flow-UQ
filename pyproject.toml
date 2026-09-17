@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PIV2Flow-UQ"
+version = "1.0.0"
+description = "Uncertainty-aware two-stage reconstruction of three-dimensional turbulent flows from PIV-like observations"
+requires-python = ">=3.10,<3.11"
+
+dependencies = [
+    "numpy==1.26.4",
+    "h5py==3.10.0",
+    "matplotlib==3.10.9",
+    "torch==2.5.1",
+    "wandb==0.27.0",
+    "optuna==4.7.0",
+    "optuna-integration[wandb]==4.7.0"
+]
+
+[tool.setuptools]
+packages = []
