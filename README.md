@@ -314,11 +314,10 @@ python scripts/RestorationMAE_SliceUNet2D_UQ.py
 The script trains:
 </p>
 
-<p align="justify">
 1. the `RestorationMAE` model for uncertainty-aware restoration of the degraded two-dimensional observation;
 2. the `Slice-Conditional U-Net` for uncertainty-aware reconstruction of the three-dimensional velocity field;
 3. the `PatchGAN` discriminator used during training of the volumetric reconstruction stage.
-</p>
+
 
 <p align="justify">
 Model checkpoints are saved during training and can subsequently be used for reconstruction and inference.
