@@ -328,7 +328,6 @@ Model checkpoints are saved during training and can subsequently be used for rec
 
 <p align="justify">
 Inference is performed using the trained model weights to reconstruct the three-dimensional velocity field from a PIV-like observation.
-The corresponding inference utilities and pretrained model weights will be added to the repository.
 </p>
 
 
