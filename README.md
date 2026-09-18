@@ -224,7 +224,7 @@ propagated into the final 3D prediction.
 
 ### Repository structure
 <p align="justify">
-The main scripts required to reproduce the reconstruction framework are located in the `scripts/` directory:
+The main scripts required to reproduce the reconstruction framework are located in the <code>scripts/<code> directory:
 </p>
 
 ```text
@@ -237,7 +237,7 @@ PIV2Flow-UQ/
 └── README.md
 ```
 <p align="justify">
-`Pre_Processing_Tool.py` generates the degraded PIV-like observations from the original three-dimensional flow fields, while `RestorationMAE_SliceUNet2D_UQ.py` contains the two-stage restoration and volumetric reconstruction framework.
+<code>Pre_Processing_Tool.py<code> generates the degraded PIV-like observations from the original three-dimensional flow fields, while <code>RestorationMAE_SliceUNet2D_UQ.py<code> contains the two-stage restoration and volumetric reconstruction framework.
 </p>
 
 ### Installation
