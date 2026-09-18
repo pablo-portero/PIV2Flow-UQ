@@ -270,7 +270,7 @@ pip install -e .
 ```
 
 <p align="justify">
-All Python dependencies required by the reconstruction framework are specified in <code>pyproject.toml</code>code>.
+All Python dependencies required by the reconstruction framework are specified in <code>pyproject.toml</code>.
 </p>
 
 ## Data
