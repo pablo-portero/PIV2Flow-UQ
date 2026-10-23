@@ -224,7 +224,7 @@ propagated into the final 3D prediction.
 
 ### Repository structure
 <p align="justify">
-The main scripts required to reproduce the reconstruction framework are located in the <code>scripts/ </code> directory:
+The main scripts required to reproduce the reconstruction framework are located in the <code>scripts/</code> directory:
 </p>
 
 ```text
