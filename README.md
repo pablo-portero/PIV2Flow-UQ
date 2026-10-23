@@ -47,7 +47,7 @@ The first stage is formulated as a 2D restoration problem.
 </p>
 
 <p align="justify">
-The input consists of a degraded three-component PIV-like velocity field
+The input consists of a degraded three-component PIV-like velocity fields
 together with a binary observation mask indicating which spatial locations are
 available and which are missing. The task therefore goes beyond conventional
 super-resolution or inpainting: the observed information is simultaneously
@@ -224,7 +224,7 @@ propagated into the final 3D prediction.
 
 ### Repository structure
 <p align="justify">
-The main scripts required to reproduce the reconstruction framework are located in the <code>scripts/<code> directory:
+The main scripts required to reproduce the reconstruction framework are located in the <code>scripts/ </code> directory:
 </p>
 
 ```text
