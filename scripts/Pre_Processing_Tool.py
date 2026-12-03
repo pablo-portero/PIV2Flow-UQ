@@ -23,21 +23,21 @@ rc('font', family='serif')
 #############################################
 
 # Choose dataset to create
-create_dataset = "Test"  # NN1, NN2, Test
+create_dataset = "Test"  # A, B, Test
 base_dir = os.path.expanduser("...")
 
-if create_dataset == "NN1":
+if create_dataset == "A":
     bases_dir = os.path.expanduser("...")  
     samples_dir    = os.path.join(base_dir, "dataset_train/CASE1")   
-    file_indices = list(range(280000, 21770001, 10000)) # training dataset_NN1
-elif create_dataset == "NN2":
+    file_indices = list(range(280000, 21770001, 10000)) # training dataset
+elif create_dataset == "B":
     bases_dir = os.path.expanduser("...")
     samples_dir     = os.path.join(base_dir, "dataset_train/CASE1") 
-    file_indices = list(range(21780000, 43300001, 10000))  # training dataset_NN2
+    file_indices = list(range(21780000, 43300001, 10000))  # training dataset
 elif create_dataset == "Test":
     bases_dir = os.path.expanduser("...")
     samples_dir     = os.path.join(base_dir, "dataset_test/CASE1") 
-    file_indices = list(range(43300000, 46680001, 10000))  # training dataset_test
+    file_indices = list(range(44000000, 46680001, 10000))  # test dataset
 
 
 
